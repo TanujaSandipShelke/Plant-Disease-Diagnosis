@@ -1,9 +1,11 @@
 # MP-09.2 – On-Device Plant Disease Diagnosis for Low-End Phones
 Name: Tanuja Sandip Shelke
+
 PRN: 2124UDSF1091
-Programme: B.Tech – Artificial Intelligence and Data Science
-Year: Third Year
-University: Sanjivani University
+
+Programme: B.Tech – Artificial Intelligence and Data Science- A
+
+
 
 **Title:** Field-Condition Generalisation and Out-of-Distribution Rejection for On-Device Plant Disease Classification
 
